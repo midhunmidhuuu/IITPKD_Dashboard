@@ -1,0 +1,76 @@
+project_id,project_title,principal_investigator,department,project_type,funding_agency,client_organization,amount_sanctioned,start_date,end_date,status,created_at
+1,Consultancy Project on Smart Grid 001,Shreya Chakraborty,Humanities and Social Sciences,Consultancy,,Hero Motors,36747085.17,2019-04-07,,Ongoing,2026-01-07 11:09:35
+2,Funded Project on AI Diagnostics 002,Pooja Raman,Mathematics,Funded,DBT,,20838264.84,2021-01-20,,Ongoing,2026-01-07 11:09:35
+3,Funded Project on Robotics 003,Deepa Mishra,Mathematics,Funded,UGC,,5437206.68,2026-11-20,,Completed,2026-01-07 11:09:35
+4,Consultancy Project on Water Purification 004,Manoj Gopal,Chemical Engineering,Consultancy,,Hero Motors,50360268.97,2018-07-13,,Ongoing,2026-01-07 11:09:35
+5,Funded Project on Smart Grid 005,Pranav Reddy,Electrical Engineering,Funded,UGC,,23929750.4,2023-10-19,,Ongoing,2026-01-07 11:09:35
+6,Funded Project on AI Diagnostics 006,Kiran Gopal,Mechanical Engineering,Funded,DBT,,68399710.71,2024-01-10,2025-12-05,Completed,2026-01-07 11:09:35
+7,Consultancy Project on Nano Sensors 007,Aparna Yadav,Chemistry,Consultancy,,Bosch,57409609.9,2026-06-10,,Completed,2026-01-07 11:09:35
+8,Funded Project on Smart Grid 008,Sneha Mehta,Mechanical Engineering,Funded,UGC,,57735255.32,2016-08-20,2018-07-11,Completed,2026-01-07 11:09:35
+9,Consultancy Project on Robotics 009,Harish Pillai,Civil Engineering,Consultancy,,Reliance Industries,23215860.51,2020-06-17,,Ongoing,2026-01-07 11:09:35
+10,Consultancy Project on Water Purification 010,Pooja Sharma,Chemistry,Consultancy,,Reliance Industries,40685833.37,2024-05-20,,Ongoing,2026-01-07 11:09:35
+11,Consultancy Project on Smart Grid 011,Harish Joshi,Electrical Engineering,Consultancy,,Tata Consultancy Services,14193305.94,2023-02-25,2024-10-06,Completed,2026-01-07 11:09:35
+12,Funded Project on Smart Grid 012,Arjun Kulkarni,Mathematics,Funded,DST,,1413981.31,2020-07-28,,Ongoing,2026-01-07 11:09:35
+13,Funded Project on Nano Sensors 013,Sneha Mehta,Humanities and Social Sciences,Funded,UGC,,64184294.42,2024-12-18,,Ongoing,2026-01-07 11:09:35
+14,Consultancy Project on Edge Computing 014,Harish Gopal,Chemistry,Consultancy,,Hero Motors,25467704.23,2021-09-21,2023-02-01,Completed,2026-01-07 11:09:35
+15,Funded Project on Biodegradable Polymers 015,Lakshmi Raman,Mechanical Engineering,Funded,DRDO,,57445951.75,2022-12-16,,Ongoing,2026-01-07 11:09:35
+16,Consultancy Project on Battery Technology 016,Vikram Chakraborty,Humanities and Social Sciences,Consultancy,,Bharat Electronics Limited,16271349.44,2016-03-21,2017-02-22,Completed,2026-01-07 11:09:35
+17,Consultancy Project on Water Purification 017,Aparna Gupta,Mathematics,Consultancy,,L&T Construction,72522286.96,2019-05-17,,Ongoing,2026-01-07 11:09:35
+18,Funded Project on Smart Grid 018,Deepa Pillai,Physics,Funded,CSIR,,6603885.48,2018-12-17,,Ongoing,2026-01-07 11:09:35
+19,Funded Project on Edge Computing 019,Kiran Gopal,Physics,Funded,CSIR,,70415769.18,2022-09-18,2024-03-17,Completed,2026-01-07 11:09:35
+20,Consultancy Project on Battery Technology 020,Vikram Krishnan,Chemistry,Consultancy,,Bosch,27468322.7,2020-10-21,2021-06-07,Completed,2026-01-07 11:09:35
+21,Consultancy Project on Nano Sensors 021,Shreya Kulkarni,Mathematics,Consultancy,,Tata Consultancy Services,33374605.06,2023-12-30,,Ongoing,2026-01-07 11:09:35
+22,Consultancy Project on Nano Sensors 022,Deepa Chakraborty,Humanities and Social Sciences,Consultancy,,Kerala PWD,50734110.93,2020-09-15,,Ongoing,2026-01-07 11:09:35
+23,Consultancy Project on Battery Technology 023,Nisha Kulkarni,Chemistry,Consultancy,,Infosys,51865167.95,2017-08-03,,Ongoing,2026-01-07 11:09:35
+24,Consultancy Project on Edge Computing 024,Lakshmi Joshi,Humanities and Social Sciences,Consultancy,,Hero Motors,8473209.65,2017-02-02,,Ongoing,2026-01-07 11:09:35
+25,Consultancy Project on Edge Computing 025,Harish Reddy,Physics,Consultancy,,L&T Construction,53434132.03,2023-09-15,2024-04-19,Completed,2026-01-07 11:09:35
+26,Consultancy Project on Battery Technology 026,Sneha Sharma,Computer Science and Engineering,Consultancy,,L&T Construction,74774235.65,2017-01-21,,Ongoing,2026-01-07 11:09:35
+27,Consultancy Project on Water Purification 027,Aparna Verma,Electrical Engineering,Consultancy,,Hero Motors,30913764.75,2018-06-27,2019-12-19,Completed,2026-01-07 11:09:35
+28,Funded Project on Water Purification 028,Isha Chakraborty,Computer Science and Engineering,Funded,UNDP,,13782716.08,2017-08-21,,Ongoing,2026-01-07 11:09:35
+29,Consultancy Project on Robotics 029,Arjun Kulkarni,Civil Engineering,Consultancy,,ABB India,17610880.56,2021-05-27,2022-07-05,Completed,2026-01-07 11:09:35
+30,Funded Project on Water Purification 030,Naveen Sharma,Mathematics,Funded,DRDO,,23770378.11,2019-10-08,,Ongoing,2026-01-07 11:09:35
+31,Funded Project on Robotics 031,Isha Reddy,Mathematics,Funded,DST,,22820201.23,2021-08-16,2023-07-09,Completed,2026-01-07 11:09:35
+32,Funded Project on Nano Sensors 032,Harish Iyer,Mathematics,Funded,Industry CSR,,28448967.26,2018-05-31,2020-04-23,Completed,2026-01-07 11:09:35
+33,Consultancy Project on Water Purification 033,Arjun Das,Chemistry,Consultancy,,Infosys,12413395.3,2020-08-30,2020-10-16,Completed,2026-01-07 11:09:35
+34,Funded Project on Battery Technology 034,Naveen Menon,Computer Science and Engineering,Funded,DBT,,23845181.34,2017-09-28,,Ongoing,2026-01-07 11:09:35
+35,Consultancy Project on Robotics 035,Manoj Gopal,Humanities and Social Sciences,Consultancy,,Bosch,46588901.2,2019-01-14,,Ongoing,2026-01-07 11:09:35
+36,Funded Project on AI Diagnostics 036,Sameer Singh,Chemistry,Funded,Industry CSR,,31781183.64,2025-12-18,2026-01-31,Completed,2026-01-07 11:09:35
+37,Funded Project on Edge Computing 037,Arjun Chakraborty,Chemistry,Funded,DBT,,37283881.13,2016-09-08,,Ongoing,2026-01-07 11:09:35
+38,Consultancy Project on Nano Sensors 038,Harish Joshi,Electrical Engineering,Consultancy,,ABB India,47618875.74,2017-03-02,,Ongoing,2026-01-07 11:09:35
+39,Consultancy Project on AI Diagnostics 039,Naveen Krishnan,Humanities and Social Sciences,Consultancy,,Metro Rail Corporation,14194597.2,2021-12-13,,Ongoing,2026-01-07 11:09:35
+40,Consultancy Project on Nano Sensors 040,Naveen Sharma,Mechanical Engineering,Consultancy,,L&T Construction,12920188.09,2017-09-29,2019-02-11,Completed,2026-01-07 11:09:35
+41,Funded Project on Edge Computing 041,Rahul Yadav,Mechanical Engineering,Funded,SERB,,74567936.2,2019-01-08,,Ongoing,2026-01-07 11:09:35
+42,Funded Project on Robotics 042,Nisha Mishra,Humanities and Social Sciences,Funded,CSIR,,67906605.33,2023-01-23,2023-07-04,Completed,2026-01-07 11:09:35
+43,Funded Project on Biodegradable Polymers 043,Divya Gopal,Humanities and Social Sciences,Funded,UNDP,,55166739.54,2026-07-27,,Ongoing,2026-01-07 11:09:35
+44,Consultancy Project on Smart Grid 044,Pooja Joshi,Physics,Consultancy,,Bharat Electronics Limited,67049124.2,2026-11-13,,Ongoing,2026-01-07 11:09:35
+45,Consultancy Project on Edge Computing 045,Naveen Verma,Computer Science and Engineering,Consultancy,,ABB India,5449119.82,2016-06-14,2017-10-01,Completed,2026-01-07 11:09:35
+46,Funded Project on Edge Computing 046,Shreya Reddy,Humanities and Social Sciences,Funded,AICTE,,68500524.21,2016-01-18,2017-08-28,Completed,2026-01-07 11:09:35
+47,Consultancy Project on Battery Technology 047,Rohit Singh,Chemistry,Consultancy,,ABB India,21325889.05,2025-05-12,,Ongoing,2026-01-07 11:09:35
+48,Consultancy Project on Robotics 048,Manoj Das,Mechanical Engineering,Consultancy,,Bharat Electronics Limited,45551862.61,2025-02-28,2026-04-01,Completed,2026-01-07 11:09:35
+49,Funded Project on Nano Sensors 049,Sneha Singh,Physics,Funded,ISRO,,72140527.28,2017-06-10,,Ongoing,2026-01-07 11:09:35
+50,Consultancy Project on Robotics 050,Sameer Verma,Mechanical Engineering,Consultancy,,Kerala PWD,63771217.08,2024-11-27,2025-06-11,Completed,2026-01-07 11:09:35
+51,Funded Project on Water Purification 051,Asha Singh,Mechanical Engineering,Funded,SERB,,66907219.23,2021-01-15,2021-12-07,Completed,2026-01-07 11:09:35
+52,Consultancy Project on AI Diagnostics 052,Rahul Iyer,Physics,Consultancy,,Metro Rail Corporation,24130313.18,2026-08-20,,Completed,2026-01-07 11:09:35
+53,Consultancy Project on Biodegradable Polymers 053,Lakshmi Patel,Computer Science and Engineering,Consultancy,,Bosch,61962543.96,2022-10-14,,Ongoing,2026-01-07 11:09:35
+54,Funded Project on AI Diagnostics 054,Asha Mishra,Civil Engineering,Funded,SERB,,15485688.42,2021-08-29,,Ongoing,2026-01-07 11:09:35
+55,Consultancy Project on Battery Technology 055,Naveen Pillai,Computer Science and Engineering,Consultancy,,Adani Group,5777315.86,2024-01-15,,Ongoing,2026-01-07 11:09:35
+56,Funded Project on Robotics 056,Kiran Iyer,Chemistry,Funded,DBT,,65883719.9,2022-09-26,2024-06-17,Completed,2026-01-07 11:09:35
+57,Funded Project on Robotics 057,Rohit Reddy,Mechanical Engineering,Funded,DST,,25212460.82,2021-03-20,2022-01-07,Completed,2026-01-07 11:09:35
+58,Consultancy Project on Battery Technology 058,Aparna Joshi,Computer Science and Engineering,Consultancy,,Bharat Electronics Limited,3056412.59,2016-07-07,,Ongoing,2026-01-07 11:09:35
+59,Funded Project on Nano Sensors 059,Sameer Sharma,Mechanical Engineering,Funded,Industry CSR,,35607124.63,2018-09-06,2019-02-20,Completed,2026-01-07 11:09:35
+60,Consultancy Project on Robotics 060,Kiran Sharma,Chemical Engineering,Consultancy,,L&T Construction,73070780.77,2026-01-02,,Ongoing,2026-01-07 11:09:35
+61,Funded Project on Water Purification 061,Isha Patel,Electrical Engineering,Funded,Industry CSR,,39165744.69,2022-11-01,,Ongoing,2026-01-07 11:09:35
+62,Consultancy Project on Biodegradable Polymers 062,Lakshmi Verma,Physics,Consultancy,,Tata Consultancy Services,14335059.07,2025-10-12,,Ongoing,2026-01-07 11:09:35
+63,Consultancy Project on Nano Sensors 063,Rohit Joshi,Computer Science and Engineering,Consultancy,,Indian Railways,59467884.75,2020-09-14,,Ongoing,2026-01-07 11:09:35
+64,Funded Project on Nano Sensors 064,Asha Mehta,Mechanical Engineering,Funded,AICTE,,40041074.22,2024-06-15,,Ongoing,2026-01-07 11:09:35
+65,Consultancy Project on Biodegradable Polymers 065,Pooja Kulkarni,Mathematics,Consultancy,,ABB India,30412191.24,2020-06-21,,Ongoing,2026-01-07 11:09:35
+66,Consultancy Project on Robotics 066,Sameer Krishnan,Chemical Engineering,Consultancy,,Kerala PWD,3438357.25,2017-02-04,,Ongoing,2026-01-07 11:09:35
+67,Consultancy Project on Nano Sensors 067,Isha Gopal,Chemistry,Consultancy,,Kerala PWD,24170060.57,2026-09-15,,Ongoing,2026-01-07 11:09:35
+68,Funded Project on Water Purification 068,Kiran Mishra,Chemistry,Funded,UNDP,,55352948.94,2026-10-17,2026-10-20,Completed,2026-01-07 11:09:35
+69,Funded Project on Biodegradable Polymers 069,Rohit Das,Chemistry,Funded,Industry CSR,,68195086.43,2026-12-15,,Ongoing,2026-01-07 11:09:35
+70,Consultancy Project on Edge Computing 070,Sneha Krishnan,Chemistry,Consultancy,,Hero Motors,30716631.68,2016-04-26,2018-03-26,Completed,2026-01-07 11:09:35
+71,Funded Project on Nano Sensors 071,Deepa Kulkarni,Physics,Funded,Industry CSR,,34227139.99,2017-08-12,,Ongoing,2026-01-07 11:09:35
+72,Funded Project on Biodegradable Polymers 072,Shreya Pillai,Mathematics,Funded,DRDO,,40957081.51,2017-09-22,2019-03-29,Completed,2026-01-07 11:09:35
+73,Consultancy Project on Nano Sensors 073,Manoj Sharma,Physics,Consultancy,,Hero Motors,45873393.55,2021-04-18,2021-09-05,Completed,2026-01-07 11:09:35
+74,Funded Project on Edge Computing 074,Naveen Iyer,Humanities and Social Sciences,Funded,DST,,67508777.9,2020-02-07,2021-11-08,Completed,2026-01-07 11:09:35
+75,Consultancy Project on Robotics 075,Pooja Nair,Electrical Engineering,Consultancy,,Bharat Electronics Limited,15307049.01,2023-11-05,2024-06-22,Completed,2026-01-07 11:09:35

@@ -1,0 +1,21 @@
+roleid,historyid,employeeid,roletype,department,startdate,enddate,status,remarks,createddate,modifieddate
+1,22,EMP267799,Warden,Humanities and Social Sciences,2023-02-27,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+2,55,EMP267534,HOD,Physics,2020-06-05,2021-05-20,Active,Interim role,2026-01-07 11:09:35,2026-01-07 11:09:35
+3,31,EMP262844,Research Chair,Chemistry,2017-12-05,2018-01-18,Relieved,,2026-01-07 11:09:35,2026-01-07 11:09:35
+4,15,EMP261418,Research Chair,Electrical Engineering,2022-10-02,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+5,7,EMP269735,HOD,Electrical Engineering,2017-01-12,2017-11-30,Active,,2026-01-07 11:09:35,2026-01-07 11:09:35
+6,48,EMP264878,Faculty Advisor,Humanities and Social Sciences,2018-04-14,2018-11-08,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+7,33,EMP264909,Registrar,Computer Science and Engineering,2023-08-21,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+8,52,EMP262554,Director,Physics,2017-03-09,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+9,36,EMP269735,Academic Coordinator,Civil Engineering,2019-05-19,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+10,58,EMP268222,Registrar,Chemistry,2024-05-13,2024-07-20,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+11,38,EMP262513,Dean,Mathematics,2020-04-11,,Active,,2026-01-07 11:09:35,2026-01-07 11:09:35
+12,35,EMP262286,Registrar,Mathematics,2022-02-20,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+13,22,EMP263566,HOD,Electrical Engineering,2021-12-03,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+14,47,EMP269735,Dean,Mathematics,2016-08-26,2017-06-05,Active,,2026-01-07 11:09:35,2026-01-07 11:09:35
+15,54,EMP268254,Placement Coordinator,Physics,2020-01-16,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+16,57,EMP263371,Registrar,Chemical Engineering,2016-12-15,2017-01-23,Active,,2026-01-07 11:09:35,2026-01-07 11:09:35
+17,47,EMP261891,Faculty Advisor,Mechanical Engineering,2019-02-24,2019-06-24,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+18,24,EMP262426,Dean,Humanities and Social Sciences,2024-03-03,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35
+19,54,EMP264878,Treasurer,Mechanical Engineering,2023-12-18,,Active,,2026-01-07 11:09:35,2026-01-07 11:09:35
+20,22,EMP262871,Placement Coordinator,Humanities and Social Sciences,2016-07-31,,Active,Additional responsibilities,2026-01-07 11:09:35,2026-01-07 11:09:35

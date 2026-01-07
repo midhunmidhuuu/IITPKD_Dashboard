@@ -1,0 +1,61 @@
+historyid,employeeid,designationid,designation,dateofjoining,dateofrelieving,appointmentmode,natureofappointment,isonlien,lienstartdate,lienenddate,lienduration,status,remarks,createddate,modifieddate
+1,EMP262871,10,Project Officer,2014-01-20,,Upgradation,Contract,Yes,2014-07-06,2014-07-14,8,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+2,EMP267799,3,Visiting Faculty,2021-04-09,,Upgradation,Adhoc,No,,,,Active,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+3,EMP263019,9,Technical Officer,2017-09-24,2018-02-21,Promotion,Visiting,NA,,,,Relieved,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+4,EMP262286,6,Assistant Professor,2010-07-08,,Upgradation,Contract,No,,,,Active,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+5,EMP268543,7,Project Officer,2023-06-02,,LDE,Contract,No,,,,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+6,EMP263371,1,Professor,2020-02-26,2022-07-23,Transfer,Regular,No,,,,Relieved,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+7,EMP269735,9,Associate Professor,2022-06-28,2023-05-13,LDE,Temporary,Yes,2022-08-18,2022-11-07,81,Relieved,,2026-01-07 11:09:35,2026-01-07 11:09:35
+8,EMP264939,3,Visiting Faculty,2012-03-28,2014-03-15,Upgradation,Temporary,NA,,,,Transferred,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+9,EMP269469,9,Technical Officer,2013-09-11,,Transfer,Regular,Yes,2014-07-01,2014-07-17,16,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+10,EMP262793,10,Technical Officer,2015-10-20,2018-01-18,Direct Recruitment,Contract,Yes,2016-07-18,2017-04-10,266,Transferred,,2026-01-07 11:09:35,2026-01-07 11:09:35
+11,EMP267002,6,Assistant Professor,2010-10-16,2013-10-06,Transfer,Contract,NA,,,,Relieved,,2026-01-07 11:09:35,2026-01-07 11:09:35
+12,EMP267820,3,Technical Officer,2015-10-07,,Direct Recruitment,Temporary,Yes,2016-03-22,2017-02-09,324,Active,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+13,EMP262871,6,Administrative Officer,2010-09-19,,Promotion,Temporary,Yes,2010-12-05,2011-01-20,46,Active,,2026-01-07 11:09:35,2026-01-07 11:09:35
+14,EMP268543,5,Associate Professor,2011-08-16,2012-08-25,Transfer,Adhoc,No,,,,Relieved,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+15,EMP267620,5,Associate Professor,2022-12-23,2024-11-08,Transfer,Adhoc,NA,,,,Transferred,,2026-01-07 11:09:35,2026-01-07 11:09:35
+16,EMP268424,1,Technical Officer,2018-05-29,,Direct Recruitment,Visiting,NA,,,,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+17,EMP262871,1,Technical Officer,2017-12-05,2019-04-13,Transfer,Adhoc,NA,,,,Relieved,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+18,EMP267002,3,Professor,2016-04-12,2018-04-01,Promotion,Contract,No,,,,Relieved,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+19,EMP262871,6,Technical Officer,2013-03-05,2014-12-02,Transfer,Visiting,NA,,,,Transferred,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+20,EMP269469,6,Visiting Faculty,2010-04-22,,LDE,Regular,Yes,2010-12-07,2011-09-22,289,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+21,EMP263218,1,Project Officer,2020-11-16,,Transfer,Temporary,No,,,,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+22,EMP269735,8,Professor,2016-05-21,2019-01-30,Direct Recruitment,Visiting,NA,,,,Relieved,,2026-01-07 11:09:35,2026-01-07 11:09:35
+23,EMP262288,5,Administrative Officer,2012-01-19,2013-08-15,Direct Recruitment,Visiting,No,,,,Relieved,,2026-01-07 11:09:35,2026-01-07 11:09:35
+24,EMP261655,6,Administrative Officer,2012-09-14,2014-02-01,Direct Recruitment,Adhoc,Yes,2013-05-03,2013-08-15,104,Transferred,,2026-01-07 11:09:35,2026-01-07 11:09:35
+25,EMP266475,10,Associate Professor,2015-05-15,2017-03-04,LDE,Adhoc,No,,,,Relieved,,2026-01-07 11:09:35,2026-01-07 11:09:35
+26,EMP267002,5,Administrative Officer,2012-09-26,,LDE,Adhoc,NA,,,,Active,,2026-01-07 11:09:35,2026-01-07 11:09:35
+27,EMP261891,2,Technical Officer,2023-07-28,,Promotion,Contract,Yes,2024-05-14,2025-04-30,351,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+28,EMP264909,6,Associate Professor,2013-02-24,2015-12-09,Transfer,Visiting,NA,,,,Relieved,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+29,EMP261418,4,Technical Officer,2016-10-30,,Transfer,Regular,Yes,2017-01-26,2017-10-29,276,Active,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+30,EMP265333,8,Technical Officer,2013-09-28,,LDE,Visiting,NA,,,,Active,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+31,EMP264625,6,Assistant Professor,2011-12-25,2012-10-13,Transfer,Temporary,No,,,,Relieved,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+32,EMP268348,6,Assistant Professor,2018-02-15,,Direct Recruitment,Contract,No,,,,Active,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+33,EMP269394,3,Professor,2023-07-11,2024-01-13,Upgradation,Visiting,NA,,,,Relieved,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+34,EMP261205,7,Professor,2016-03-20,,Promotion,Contract,No,,,,Active,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+35,EMP268653,3,Professor,2019-06-16,2020-08-07,Transfer,Contract,No,,,,Relieved,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+36,EMP263371,9,Visiting Faculty,2015-07-23,2018-05-29,Transfer,Adhoc,No,,,,Relieved,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+37,EMP263566,1,Professor,2010-03-23,2011-01-28,Direct Recruitment,Contract,NA,,,,Relieved,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+38,EMP268348,3,Administrative Officer,2010-12-06,,Promotion,Visiting,Yes,2011-07-13,2012-05-31,323,Active,,2026-01-07 11:09:35,2026-01-07 11:09:35
+39,EMP264939,4,Administrative Officer,2018-04-30,,Promotion,Visiting,No,,,,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+40,EMP262793,7,Administrative Officer,2012-06-26,2013-05-18,Transfer,Visiting,NA,,,,Relieved,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+41,EMP265584,8,Administrative Officer,2017-11-16,,Upgradation,Temporary,Yes,2017-12-16,2018-02-18,64,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+42,EMP262426,7,Project Officer,2020-03-05,,Direct Recruitment,Regular,No,,,,Active,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+43,EMP265333,3,Professor,2022-11-04,2023-03-21,Direct Recruitment,Temporary,NA,,,,Transferred,,2026-01-07 11:09:35,2026-01-07 11:09:35
+44,EMP265333,6,Project Officer,2016-12-07,2017-06-25,Upgradation,Temporary,Yes,2017-01-04,2017-12-06,336,Transferred,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+45,EMP268254,2,Professor,2021-11-16,,Direct Recruitment,Adhoc,NA,,,,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+46,EMP264625,10,Assistant Professor,2023-02-25,,Upgradation,Regular,NA,,,,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+47,EMP267002,1,Associate Professor,2020-05-26,,Promotion,Adhoc,No,,,,Active,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+48,EMP261655,1,Assistant Professor,2017-08-03,2018-11-14,Promotion,Regular,No,,,,Relieved,,2026-01-07 11:09:35,2026-01-07 11:09:35
+49,EMP267378,8,Associate Professor,2022-10-14,,Promotion,Contract,NA,,,,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+50,EMP267820,10,Visiting Faculty,2014-03-06,2016-03-23,Transfer,Visiting,NA,,,,Transferred,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+51,EMP267002,6,Visiting Faculty,2012-09-04,,Direct Recruitment,Temporary,No,,,,Active,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+52,EMP268348,9,Associate Professor,2023-12-10,,Direct Recruitment,Contract,Yes,2024-05-07,2025-01-14,252,Active,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+53,EMP269607,9,Associate Professor,2023-12-15,2026-06-19,Upgradation,Visiting,No,,,,Relieved,,2026-01-07 11:09:35,2026-01-07 11:09:35
+54,EMP262844,3,Administrative Officer,2010-10-04,2013-01-11,Direct Recruitment,Regular,Yes,2010-11-17,2011-09-12,299,Relieved,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+55,EMP262844,8,Assistant Professor,2016-02-23,,LDE,Contract,NA,,,,Active,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+56,EMP262513,3,Associate Professor,2012-11-14,,Promotion,Regular,No,,,,Active,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35
+57,EMP267620,1,Professor,2016-03-13,2016-06-21,Direct Recruitment,Regular,NA,,,,Transferred,Excellent performer,2026-01-07 11:09:35,2026-01-07 11:09:35
+58,EMP263218,7,Technical Officer,2017-03-07,2017-04-24,Transfer,Temporary,NA,,,,Relieved,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+59,EMP269607,7,Assistant Professor,2017-02-23,,Transfer,Temporary,No,,,,Active,Promoted,2026-01-07 11:09:35,2026-01-07 11:09:35
+60,EMP262513,3,Administrative Officer,2022-02-04,2023-07-14,Upgradation,Adhoc,Yes,2022-10-20,2023-06-23,246,Transferred,Transferred,2026-01-07 11:09:35,2026-01-07 11:09:35

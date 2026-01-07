@@ -1,0 +1,16 @@
+externid,employeeid,empname,department,industry_name,startdate,enddate,type,remarks,createddate,modifieddate
+1,EMP268348,Asha Iyer,Electrical Engineering,TCS,2021-08-01,2021-12-29,Industrial Visit,,2026-01-07 11:09:35,2026-01-07 11:09:35
+2,EMP267820,Divya Pillai,Chemical Engineering,TCS,2023-03-20,2023-06-09,Training,Extended engagement,2026-01-07 11:09:35,2026-01-07 11:09:35
+3,EMP261655,Deepa Joshi,Civil Engineering,Amazon,2020-06-02,2020-10-14,Training,Completed successfully,2026-01-07 11:09:35,2026-01-07 11:09:35
+4,EMP263218,Pooja Reddy,Humanities and Social Sciences,Microsoft,2022-05-29,2022-07-31,Training,Ongoing,2026-01-07 11:09:35,2026-01-07 11:09:35
+5,EMP268424,Deepa Das,Chemical Engineering,TCS,2020-02-10,2020-04-08,Training,Extended engagement,2026-01-07 11:09:35,2026-01-07 11:09:35
+6,EMP269735,Deepa Krishnan,Chemical Engineering,Siemens,2020-01-13,2020-05-11,Training,Ongoing,2026-01-07 11:09:35,2026-01-07 11:09:35
+7,EMP261776,Rohit Gopal,Electrical Engineering,Microsoft,2022-06-26,2022-11-09,Training,Ongoing,2026-01-07 11:09:35,2026-01-07 11:09:35
+8,EMP267378,Nisha Yadav,Chemistry,Microsoft,2020-05-08,2020-09-09,Industrial Visit,Completed successfully,2026-01-07 11:09:35,2026-01-07 11:09:35
+9,EMP261107,Harish Kulkarni,Mechanical Engineering,Microsoft,2022-07-14,2022-12-16,Industrial Visit,Ongoing,2026-01-07 11:09:35,2026-01-07 11:09:35
+10,EMP262339,Vikram Sharma,Mechanical Engineering,Accenture,2023-03-08,2023-05-08,Training,Completed successfully,2026-01-07 11:09:35,2026-01-07 11:09:35
+11,EMP262793,Sameer Sharma,Humanities and Social Sciences,Bosch,2021-05-04,2021-06-04,Research Collaboration,,2026-01-07 11:09:35,2026-01-07 11:09:35
+12,EMP268254,Pranav Nair,Mathematics,Siemens,2023-08-24,2024-02-16,Training,Ongoing,2026-01-07 11:09:35,2026-01-07 11:09:35
+13,EMP266475,Naveen Kulkarni,Chemistry,Infosys,2021-04-02,2021-08-01,Research Collaboration,Completed successfully,2026-01-07 11:09:35,2026-01-07 11:09:35
+14,EMP263566,Vikram Kulkarni,Chemical Engineering,Intel,2020-01-08,2020-06-18,Training,,2026-01-07 11:09:35,2026-01-07 11:09:35
+15,EMP268254,Vikram Singh,Chemistry,Google,2021-09-11,2022-01-03,Training,Ongoing,2026-01-07 11:09:35,2026-01-07 11:09:35

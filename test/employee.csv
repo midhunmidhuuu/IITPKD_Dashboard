@@ -1,0 +1,51 @@
+employeeid,empname,email,phonenumber,bloodgroup,dateofbirth,gender,department,currentdesignationid,isactive,category,pwd_exs,state,createddate,modifieddate
+EMP267620,Manoj Menon,manojmenon24@iitpkd.ac.in,9494825039,B+,1978-03-08,Transgender,Electrical Engineering,10,TRUE,ST,FALSE,Goa,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP265333,Naveen Mehta,naveenmehta94@iitpkd.ac.in,9032329677,B-,1976-06-21,Female,Humanities and Social Sciences,6,TRUE,SC,TRUE,Karnataka,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP269394,Rahul Raman,rahulraman31@iitpkd.ac.in,9294088288,O-,1992-12-02,Male,Mathematics,6,FALSE,SC,TRUE,Bihar,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP261891,Divya Mishra,divyamishra43@iitpkd.ac.in,9810749426,A-,1989-12-11,Female,Electrical Engineering,3,FALSE,OBC,TRUE,Maharashtra,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP268424,Aparna Yadav,aparnayadav31@iitpkd.ac.in,9048846178,AB+,1974-03-08,Male,Chemical Engineering,6,TRUE,OBC,FALSE,Andhra Pradesh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP263566,Shreya Chakraborty,shreyachakraborty32@iitpkd.ac.in,9627948890,AB+,1972-03-13,Male,Mathematics,6,TRUE,SC,TRUE,Goa,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP268222,Pooja Gupta,poojagupta70@iitpkd.ac.in,9322117998,B+,1978-08-18,Female,Computer Science and Engineering,8,FALSE,EWS,FALSE,Haryana,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP262426,Aparna Raman,aparnaraman55@iitpkd.ac.in,9465075791,O-,1974-09-29,Transgender,Chemical Engineering,6,TRUE,EWS,TRUE,Kerala,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP262513,Deepa Sharma,deepasharma80@iitpkd.ac.in,9036177431,O+,1995-12-19,Transgender,Humanities and Social Sciences,10,TRUE,GEN,FALSE,Uttar Pradesh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP261655,Arjun Chakraborty,arjunchakraborty80@iitpkd.ac.in,9321015685,AB-,1971-03-13,Male,Humanities and Social Sciences,4,FALSE,SC,TRUE,Tamil Nadu,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP261205,Pranav Nair,pranavnair85@iitpkd.ac.in,9216165298,O-,1975-03-04,Male,Chemistry,5,TRUE,ST,TRUE,Assam,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP269469,Pranav Mehta,pranavmehta15@iitpkd.ac.in,9950401960,AB-,1979-07-04,Male,Humanities and Social Sciences,10,TRUE,ST,TRUE,Bihar,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP265187,Nisha Patel,nishapatel92@iitpkd.ac.in,9021932247,B-,1990-03-20,Female,Mathematics,2,TRUE,SC,FALSE,Kerala,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP263371,Rahul Yadav,rahulyadav84@iitpkd.ac.in,9799967376,B-,1970-03-31,Female,Physics,7,FALSE,SC,FALSE,Chhattisgarh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP265584,Naveen Patel,naveenpatel21@iitpkd.ac.in,9819159579,B-,1991-04-01,Female,Humanities and Social Sciences,9,TRUE,ST,TRUE,West Bengal,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP261418,Rohit Singh,rohitsingh64@iitpkd.ac.in,9917660079,B-,1988-10-05,Female,Civil Engineering,6,TRUE,GEN,TRUE,Assam,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP267002,Arjun Reddy,arjunreddy90@iitpkd.ac.in,9170814109,B+,1975-02-27,Transgender,Mathematics,9,FALSE,ST,FALSE,Maharashtra,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP268348,Pranav Menon,pranavmenon50@iitpkd.ac.in,9828366299,B-,1994-06-16,Transgender,Humanities and Social Sciences,6,TRUE,GEN,FALSE,Kerala,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP262554,Pranav Nair,pranavnair50@iitpkd.ac.in,9572723927,A-,1985-03-08,Transgender,Mechanical Engineering,2,FALSE,ST,TRUE,Maharashtra,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP261107,Shreya Iyer,shreyaiyer12@iitpkd.ac.in,9837156422,AB+,1993-03-07,Female,Physics,7,TRUE,ST,TRUE,Telangana,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP267534,Pooja Sharma,poojasharma72@iitpkd.ac.in,9209968940,O+,1970-03-12,Transgender,Civil Engineering,7,FALSE,OBC,FALSE,Rajasthan,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP266475,Lakshmi Iyer,lakshmiiyer66@iitpkd.ac.in,9189150802,B+,1973-02-13,Transgender,Mathematics,9,TRUE,ST,TRUE,Tamil Nadu,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP269735,Aparna Pillai,aparnapillai56@iitpkd.ac.in,9312856636,AB+,1986-07-13,Female,Civil Engineering,1,TRUE,SC,TRUE,Maharashtra,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP264878,Harish Nair,harishnair83@iitpkd.ac.in,9492992475,AB-,1983-02-19,Male,Mathematics,5,TRUE,GEN,TRUE,Andhra Pradesh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP263218,Asha Das,ashadas83@iitpkd.ac.in,9718012134,AB-,1975-04-04,Transgender,Electrical Engineering,8,TRUE,OBC,TRUE,Karnataka,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP264939,Naveen Krishnan,naveenkrishnan73@iitpkd.ac.in,9431979206,AB-,1980-10-27,Female,Physics,2,TRUE,GEN,TRUE,Rajasthan,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP262793,Sneha Iyer,snehaiyer53@iitpkd.ac.in,9787539195,O-,1995-03-18,Male,Humanities and Social Sciences,2,TRUE,ST,TRUE,Bihar,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP262339,Vikram Verma,vikramverma49@iitpkd.ac.in,9259364030,O-,1978-11-27,Female,Chemical Engineering,8,FALSE,ST,FALSE,Jharkhand,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP266680,Sameer Sharma,sameersharma99@iitpkd.ac.in,9405115116,B+,1972-03-12,Transgender,Humanities and Social Sciences,10,TRUE,SC,TRUE,Haryana,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP268254,Rahul Mehta,rahulmehta48@iitpkd.ac.in,9224247720,A+,1981-02-19,Transgender,Computer Science and Engineering,9,TRUE,SC,FALSE,Tamil Nadu,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP261830,Lakshmi Joshi,lakshmijoshi86@iitpkd.ac.in,9814793890,B+,1991-01-26,Female,Humanities and Social Sciences,2,TRUE,ST,FALSE,Rajasthan,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP268180,Pranav Iyer,pranaviyer43@iitpkd.ac.in,9553602022,A+,1971-08-29,Male,Chemistry,5,TRUE,EWS,FALSE,Maharashtra,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP264909,Harish Yadav,harishyadav60@iitpkd.ac.in,9836677028,O-,1993-05-08,Female,Chemistry,2,FALSE,OBC,FALSE,Uttar Pradesh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP262871,Divya Mehta,divyamehta67@iitpkd.ac.in,9282664685,AB+,1980-03-31,Male,Mathematics,1,TRUE,EWS,TRUE,Gujarat,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP269607,Rohit Joshi,rohitjoshi51@iitpkd.ac.in,9040048092,A+,1975-04-06,Female,Physics,6,TRUE,SC,FALSE,Assam,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP266384,Shreya Yadav,shreyayadav66@iitpkd.ac.in,9260540146,AB-,1988-01-21,Female,Chemistry,10,FALSE,ST,TRUE,Madhya Pradesh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP262844,Sneha Kulkarni,snehakulkarni65@iitpkd.ac.in,9676066493,AB-,1989-01-13,Male,Physics,9,FALSE,OBC,TRUE,Assam,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP262286,Lakshmi Reddy,lakshmireddy60@iitpkd.ac.in,9277370284,O+,1971-05-19,Female,Mathematics,4,TRUE,EWS,TRUE,Maharashtra,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP267378,Kiran Krishnan,kirankrishnan13@iitpkd.ac.in,9309784257,O-,1992-01-25,Male,Mechanical Engineering,5,FALSE,SC,FALSE,Odisha,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP263019,Deepa Sharma,deepasharma19@iitpkd.ac.in,9905435109,O+,1992-03-12,Female,Civil Engineering,2,FALSE,SC,TRUE,Telangana,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP268107,Harish Yadav,harishyadav56@iitpkd.ac.in,9055783955,AB-,1978-07-26,Transgender,Electrical Engineering,8,TRUE,ST,FALSE,Rajasthan,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP267799,Harish Reddy,harishreddy24@iitpkd.ac.in,9946320287,O-,1992-12-08,Male,Computer Science and Engineering,3,FALSE,SC,FALSE,Andhra Pradesh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP266732,Aparna Raman,aparnaraman78@iitpkd.ac.in,9145565046,B+,1974-02-19,Transgender,Chemical Engineering,3,FALSE,ST,FALSE,Maharashtra,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP267820,Divya Das,divyadas18@iitpkd.ac.in,9441451597,A-,1976-01-26,Transgender,Mechanical Engineering,9,FALSE,ST,FALSE,Uttar Pradesh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP268653,Nisha Mehta,nishamehta31@iitpkd.ac.in,9440139001,AB-,1985-05-07,Female,Electrical Engineering,8,TRUE,SC,TRUE,Goa,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP268543,Kiran Nair,kirannair46@iitpkd.ac.in,9146778548,A-,1995-05-27,Male,Computer Science and Engineering,10,FALSE,EWS,TRUE,Chhattisgarh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP264625,Kiran Mehta,kiranmehta60@iitpkd.ac.in,9266664341,A-,1980-11-01,Female,Civil Engineering,4,FALSE,EWS,FALSE,Uttar Pradesh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP266536,Sneha Das,snehadas50@iitpkd.ac.in,9897215529,O+,1976-07-25,Female,Mechanical Engineering,10,FALSE,ST,TRUE,Karnataka,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP261776,Naveen Mishra,naveenmishra18@iitpkd.ac.in,9161216619,A+,1986-11-20,Female,Chemical Engineering,8,FALSE,EWS,FALSE,Madhya Pradesh,2026-01-07 11:09:35,2026-01-07 11:09:35
+EMP262288,Nisha Pillai,nishapillai82@iitpkd.ac.in,9982368122,B-,1991-05-09,Female,Mathematics,8,TRUE,SC,FALSE,Haryana,2026-01-07 11:09:35,2026-01-07 11:09:35

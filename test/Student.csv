@@ -1,0 +1,101 @@
+rollno,name,program,yearofadmission,batch,branch,department,pwd,state,category,gender,status
+2016MS0001,Isha Chakraborty,MS,2016,Jul,Systems Engineering,Civil Engineering,FALSE,Tamil Nadu,ST,Male,Graduated
+2022BT0002,Isha Pillai,BTech,2022,Jan,Chemical,Mechanical Engineering,TRUE,Punjab,OBC,Male,Graduated
+2022MT0003,Harish Verma,MTech,2022,Jul,Data Science,Physics,FALSE,Rajasthan,Gen,Male,Slowpace
+2026MS0004,Divya Chakraborty,MS,2026,Jul,Systems Engineering,Humanities and Social Sciences,TRUE,Gujarat,Gen,Female,Slowpace
+2024MS0005,Sneha Krishnan,MS,2024,Jul,Systems Engineering,Chemical Engineering,TRUE,Karnataka,OBC,Transgender,Graduated
+2024MT0006,Asha Raman,MTech,2024,Jan,Thermal Engineering,Chemistry,TRUE,Jharkhand,SC,Female,Slowpace
+2018MS0007,Asha Mehta,MSc,2018,Jul,Chemistry,Electrical Engineering,TRUE,Delhi,Gen,Transgender,Ongoing
+2022MS0008,Pranav Mishra,MSc,2022,Jan,Chemistry,Humanities and Social Sciences,TRUE,West Bengal,OBC,Transgender,Slowpace
+2021BT0009,Sneha Pillai,BTech,2021,Jul,Civil,Chemistry,FALSE,Assam,SC,Transgender,Graduated
+2017MS0010,Kiran Chakraborty,MSc,2017,Jul,Physics,Chemistry,FALSE,Rajasthan,Gen,Female,Slowpace
+2019MS0011,Deepa Raman,MSc,2019,Jan,Mathematics,Chemistry,TRUE,Karnataka,Gen,Female,Slowpace
+2022PH0012,Lakshmi Kulkarni,PhD,2022,Jul,Computer Science,Chemistry,TRUE,Kerala,OBC,Male,Graduated
+2020PH0013,Sneha Singh,PhD,2020,Jan,Chemistry,Humanities and Social Sciences,FALSE,Odisha,OBC,Transgender,Graduated
+2023MS0014,Manoj Krishnan,MSc,2023,Jul,Physics,Civil Engineering,FALSE,Andhra Pradesh,ST,Transgender,Slowpace
+2018MT0015,Asha Mishra,MTech,2018,Jul,Structural Engineering,Computer Science and Engineering,FALSE,Odisha,Gen,Male,Ongoing
+2024BT0016,Arjun Chakraborty,BTech,2024,Jul,Mechanical,Chemical Engineering,FALSE,Madhya Pradesh,EWS,Male,Ongoing
+2021MS0017,Aparna Krishnan,MS,2021,Jul,Systems Engineering,Civil Engineering,TRUE,Andhra Pradesh,OBC,Male,Graduated
+2017BT0018,Aparna Chakraborty,BTech,2017,Jul,Mechanical,Humanities and Social Sciences,FALSE,Tamil Nadu,EWS,Transgender,Slowpace
+2020MT0019,Naveen Krishnan,MTech,2020,Jan,Thermal Engineering,Chemistry,TRUE,Madhya Pradesh,ST,Female,Slowpace
+2026MS0020,Rahul Iyer,MS,2026,Jul,Computer Science,Mechanical Engineering,FALSE,Gujarat,OBC,Transgender,Ongoing
+2026BT0021,Sameer Kulkarni,BTech,2026,Jan,Computer Science,Physics,FALSE,West Bengal,OBC,Male,Ongoing
+2022MT0022,Aparna Singh,MTech,2022,Jul,Thermal Engineering,Civil Engineering,TRUE,Goa,EWS,Male,Graduated
+2016MS0023,Isha Sharma,MS,2016,Jul,Materials Science,Physics,TRUE,Goa,ST,Female,Slowpace
+2026PH0024,Lakshmi Raman,PhD,2026,Jul,Physics,Civil Engineering,TRUE,Karnataka,SC,Transgender,Ongoing
+2023PH0025,Pooja Raman,PhD,2023,Jan,Computer Science,Chemical Engineering,TRUE,Delhi,EWS,Transgender,Graduated
+2023PH0026,Nisha Gupta,PhD,2023,Jan,Mechanical Engineering,Chemistry,FALSE,Maharashtra,EWS,Transgender,Ongoing
+2022BT0027,Naveen Iyer,BTech,2022,Jan,Computer Science,Humanities and Social Sciences,FALSE,Delhi,SC,Male,Graduated
+2021BT0028,Harish Gopal,BTech,2021,Jan,Civil,Chemical Engineering,FALSE,Delhi,EWS,Female,Ongoing
+2023MT0029,Sneha Nair,MTech,2023,Jul,Power Systems,Civil Engineering,FALSE,Haryana,Gen,Transgender,Slowpace
+2020MS0030,Asha Das,MSc,2020,Jan,Chemistry,Civil Engineering,TRUE,Assam,SC,Transgender,Slowpace
+2020PH0031,Divya Gopal,PhD,2020,Jul,Chemistry,Humanities and Social Sciences,TRUE,Tamil Nadu,EWS,Female,Slowpace
+2016MT0032,Sneha Raman,MTech,2016,Jan,Thermal Engineering,Humanities and Social Sciences,TRUE,Tamil Nadu,SC,Transgender,Graduated
+2016PH0033,Pranav Raman,PhD,2016,Jul,Physics,Mathematics,FALSE,West Bengal,EWS,Female,Ongoing
+2023MS0034,Lakshmi Gopal,MS,2023,Jul,Systems Engineering,Electrical Engineering,TRUE,Gujarat,OBC,Male,Slowpace
+2023MS0035,Pooja Kulkarni,MSc,2023,Jan,Physics,Mechanical Engineering,FALSE,West Bengal,Gen,Transgender,Slowpace
+2023BT0036,Lakshmi Mishra,BTech,2023,Jul,Computer Science,Chemical Engineering,TRUE,Haryana,EWS,Male,Slowpace
+2019MT0037,Divya Raman,MTech,2019,Jul,Structural Engineering,Mathematics,FALSE,Gujarat,OBC,Male,Ongoing
+2025MT0038,Rahul Chakraborty,MTech,2025,Jan,Data Science,Chemistry,FALSE,Assam,SC,Transgender,Slowpace
+2021PH0039,Shreya Gopal,PhD,2021,Jan,Computer Science,Physics,FALSE,Telangana,ST,Male,Slowpace
+2017MT0040,Deepa Patel,MTech,2017,Jul,Structural Engineering,Mathematics,FALSE,Gujarat,OBC,Female,Slowpace
+2024MT0041,Harish Menon,MTech,2024,Jul,Data Science,Chemical Engineering,FALSE,Jharkhand,OBC,Transgender,Graduated
+2018PH0042,Deepa Raman,PhD,2018,Jul,Chemistry,Civil Engineering,TRUE,Uttar Pradesh,OBC,Female,Graduated
+2018MS0043,Pooja Sharma,MSc,2018,Jan,Chemistry,Chemical Engineering,FALSE,Maharashtra,EWS,Transgender,Ongoing
+2020MT0044,Isha Krishnan,MTech,2020,Jul,Structural Engineering,Electrical Engineering,TRUE,Tamil Nadu,Gen,Female,Graduated
+2024MS0045,Deepa Raman,MSc,2024,Jan,Mathematics,Civil Engineering,TRUE,Odisha,OBC,Male,Slowpace
+2018MS0046,Shreya Gupta,MSc,2018,Jan,Mathematics,Electrical Engineering,FALSE,Assam,EWS,Female,Slowpace
+2016MS0047,Asha Kulkarni,MS,2016,Jan,Systems Engineering,Chemical Engineering,FALSE,Maharashtra,EWS,Female,Ongoing
+2024MS0048,Lakshmi Chakraborty,MSc,2024,Jul,Mathematics,Electrical Engineering,FALSE,Chhattisgarh,ST,Male,Ongoing
+2018MS0049,Vikram Verma,MSc,2018,Jul,Chemistry,Humanities and Social Sciences,TRUE,Jharkhand,EWS,Female,Slowpace
+2018PH0050,Harish Chakraborty,PhD,2018,Jan,Computer Science,Chemical Engineering,FALSE,Tamil Nadu,EWS,Transgender,Ongoing
+2025MS0051,Pranav Mehta,MS,2025,Jul,Computer Science,Chemistry,FALSE,Odisha,SC,Female,Slowpace
+2026MS0052,Aparna Reddy,MS,2026,Jan,Materials Science,Mathematics,FALSE,Kerala,EWS,Male,Ongoing
+2026MS0053,Aparna Chakraborty,MSc,2026,Jan,Mathematics,Chemistry,FALSE,Chhattisgarh,SC,Transgender,Graduated
+2019BT0054,Shreya Verma,BTech,2019,Jan,Electrical,Computer Science and Engineering,FALSE,Chhattisgarh,EWS,Male,Slowpace
+2023BT0055,Arjun Mishra,BTech,2023,Jul,Electrical,Humanities and Social Sciences,TRUE,Jharkhand,EWS,Transgender,Slowpace
+2018PH0056,Manoj Pillai,PhD,2018,Jul,Chemistry,Physics,FALSE,Kerala,ST,Female,Graduated
+2024MS0057,Kiran Mehta,MS,2024,Jan,Computer Science,Chemical Engineering,FALSE,Chhattisgarh,SC,Transgender,Slowpace
+2022BT0058,Rahul Gopal,BTech,2022,Jul,Chemical,Chemical Engineering,FALSE,Punjab,ST,Male,Slowpace
+2025MS0059,Asha Patel,MSc,2025,Jan,Mathematics,Humanities and Social Sciences,TRUE,Punjab,SC,Female,Ongoing
+2021PH0060,Pooja Pillai,PhD,2021,Jul,Mechanical Engineering,Chemistry,FALSE,Karnataka,Gen,Transgender,Ongoing
+2016MS0061,Kiran Sharma,MS,2016,Jan,Systems Engineering,Mechanical Engineering,FALSE,West Bengal,OBC,Transgender,Ongoing
+2023MS0062,Arjun Raman,MS,2023,Jul,Systems Engineering,Chemical Engineering,FALSE,Goa,ST,Female,Graduated
+2021MT0063,Deepa Iyer,MTech,2021,Jul,Data Science,Chemical Engineering,FALSE,Gujarat,SC,Male,Graduated
+2023MS0064,Vikram Patel,MSc,2023,Jan,Mathematics,Humanities and Social Sciences,TRUE,Karnataka,Gen,Transgender,Graduated
+2023PH0065,Naveen Mishra,PhD,2023,Jul,Physics,Humanities and Social Sciences,TRUE,West Bengal,Gen,Transgender,Ongoing
+2019MT0066,Arjun Menon,MTech,2019,Jul,Thermal Engineering,Physics,FALSE,Odisha,EWS,Female,Ongoing
+2016BT0067,Vikram Nair,BTech,2016,Jul,Mechanical,Electrical Engineering,FALSE,Kerala,ST,Transgender,Graduated
+2018MT0068,Manoj Yadav,MTech,2018,Jul,Thermal Engineering,Humanities and Social Sciences,TRUE,Karnataka,EWS,Male,Slowpace
+2026MT0069,Manoj Krishnan,MTech,2026,Jul,Thermal Engineering,Humanities and Social Sciences,FALSE,Uttar Pradesh,SC,Male,Ongoing
+2016BT0070,Asha Kulkarni,BTech,2016,Jul,Electrical,Electrical Engineering,TRUE,Punjab,Gen,Transgender,Slowpace
+2021MS0071,Vikram Krishnan,MSc,2021,Jul,Chemistry,Civil Engineering,TRUE,Assam,Gen,Female,Slowpace
+2021MS0072,Naveen Mehta,MS,2021,Jan,Materials Science,Computer Science and Engineering,FALSE,Assam,EWS,Male,Ongoing
+2016MS0073,Arjun Iyer,MSc,2016,Jan,Physics,Electrical Engineering,TRUE,Karnataka,ST,Female,Ongoing
+2018MS0074,Sneha Sharma,MS,2018,Jan,Systems Engineering,Mathematics,FALSE,Maharashtra,SC,Female,Graduated
+2026PH0075,Naveen Pillai,PhD,2026,Jul,Chemistry,Electrical Engineering,FALSE,Gujarat,SC,Transgender,Graduated
+2026MS0076,Rahul Gupta,MSc,2026,Jan,Physics,Chemical Engineering,FALSE,Gujarat,EWS,Female,Ongoing
+2023MS0077,Shreya Mehta,MSc,2023,Jan,Physics,Civil Engineering,FALSE,Maharashtra,ST,Male,Graduated
+2025MS0078,Arjun Verma,MS,2025,Jan,Computer Science,Mathematics,FALSE,West Bengal,EWS,Transgender,Slowpace
+2026MS0079,Manoj Menon,MS,2026,Jan,Materials Science,Computer Science and Engineering,FALSE,West Bengal,SC,Transgender,Graduated
+2020MS0080,Kiran Kulkarni,MS,2020,Jul,Computer Science,Electrical Engineering,FALSE,West Bengal,OBC,Transgender,Graduated
+2020MT0081,Naveen Gupta,MTech,2020,Jan,Structural Engineering,Chemical Engineering,FALSE,Karnataka,EWS,Transgender,Slowpace
+2017BT0082,Sneha Krishnan,BTech,2017,Jan,Chemical,Physics,FALSE,Maharashtra,Gen,Transgender,Ongoing
+2017MT0083,Asha Menon,MTech,2017,Jan,Structural Engineering,Civil Engineering,FALSE,Gujarat,OBC,Male,Graduated
+2024BT0084,Kiran Das,BTech,2024,Jan,Electrical,Mechanical Engineering,FALSE,Delhi,SC,Female,Ongoing
+2026MS0085,Lakshmi Pillai,MS,2026,Jul,Systems Engineering,Mathematics,TRUE,Punjab,SC,Male,Graduated
+2020BT0086,Pranav Raman,BTech,2020,Jan,Computer Science,Electrical Engineering,TRUE,Chhattisgarh,EWS,Male,Graduated
+2023PH0087,Divya Sharma,PhD,2023,Jul,Physics,Chemistry,FALSE,Uttar Pradesh,Gen,Female,Graduated
+2023MT0088,Kiran Krishnan,MTech,2023,Jan,Data Science,Chemical Engineering,FALSE,Jharkhand,EWS,Female,Slowpace
+2016PH0089,Shreya Raman,PhD,2016,Jan,Physics,Chemistry,TRUE,Punjab,EWS,Transgender,Ongoing
+2020MS0090,Rohit Joshi,MSc,2020,Jan,Chemistry,Electrical Engineering,FALSE,Karnataka,SC,Transgender,Ongoing
+2025MS0091,Deepa Kulkarni,MS,2025,Jan,Computer Science,Chemical Engineering,TRUE,Rajasthan,OBC,Male,Graduated
+2019BT0092,Naveen Krishnan,BTech,2019,Jan,Electrical,Chemistry,TRUE,Assam,ST,Transgender,Graduated
+2020PH0093,Rahul Chakraborty,PhD,2020,Jan,Computer Science,Humanities and Social Sciences,FALSE,Bihar,SC,Transgender,Ongoing
+2020MS0094,Nisha Reddy,MSc,2020,Jan,Chemistry,Mechanical Engineering,TRUE,Haryana,EWS,Female,Ongoing
+2023PH0095,Lakshmi Verma,PhD,2023,Jan,Computer Science,Mechanical Engineering,TRUE,Rajasthan,Gen,Female,Slowpace
+2024MS0096,Isha Gopal,MS,2024,Jul,Systems Engineering,Physics,FALSE,Bihar,EWS,Male,Ongoing
+2026MS0097,Isha Verma,MSc,2026,Jul,Chemistry,Computer Science and Engineering,TRUE,Assam,ST,Male,Slowpace
+2026PH0098,Pooja Raman,PhD,2026,Jan,Physics,Civil Engineering,TRUE,Jharkhand,EWS,Male,Graduated
+2018MS0099,Arjun Sharma,MS,2018,Jan,Systems Engineering,Chemical Engineering,FALSE,Uttar Pradesh,ST,Female,Graduated
+2018PH0100,Sameer Chakraborty,PhD,2018,Jan,Mechanical Engineering,Chemistry,TRUE,Goa,Gen,Female,Graduated

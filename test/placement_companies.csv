@@ -1,0 +1,61 @@
+company_id,placement_year,company_name,sector,offers,hires,is_top_recruiter,created_at
+1,2019,TechVentures,Consulting,8,5,FALSE,2026-01-07 11:09:35
+2,2019,AeroDynamics,Finance,9,7,FALSE,2026-01-07 11:09:35
+3,2019,PrimeDynamics,Research,24,13,TRUE,2026-01-07 11:09:35
+4,2019,GreenLabs,Consulting,10,7,FALSE,2026-01-07 11:09:35
+5,2019,NovaNetworks,Research,6,5,FALSE,2026-01-07 11:09:35
+6,2019,OptiPartners,Analytics,16,12,TRUE,2026-01-07 11:09:35
+7,2019,TechLabs,Finance,10,6,FALSE,2026-01-07 11:09:35
+8,2019,InfoDynamics,Core Engineering,12,6,FALSE,2026-01-07 11:09:35
+9,2019,NextSolutions,Manufacturing,22,12,TRUE,2026-01-07 11:09:35
+10,2019,NovaGlobal,Consulting,23,14,TRUE,2026-01-07 11:09:35
+11,2019,AeroSystems,Analytics,1,1,FALSE,2026-01-07 11:09:35
+12,2019,GreenDynamics,Core Engineering,20,18,TRUE,2026-01-07 11:09:35
+13,2020,AeroSolutions,Analytics,5,3,FALSE,2026-01-07 11:09:35
+14,2020,OptiNetworks,Energy,3,3,FALSE,2026-01-07 11:09:35
+15,2020,NovaSolutions,Energy,23,21,TRUE,2026-01-07 11:09:35
+16,2020,DataSystems,Core Engineering,23,20,TRUE,2026-01-07 11:09:35
+17,2020,TechWorks,Research,15,9,TRUE,2026-01-07 11:09:35
+18,2020,UltraVentures,Research,8,5,FALSE,2026-01-07 11:09:35
+19,2020,AeroLabs,Energy,10,6,FALSE,2026-01-07 11:09:35
+20,2020,AeroVentures,Energy,7,3,FALSE,2026-01-07 11:09:35
+21,2020,PrimeNetworks,Consulting,20,17,TRUE,2026-01-07 11:09:35
+22,2020,UltraNetworks,Core Engineering,4,2,FALSE,2026-01-07 11:09:35
+23,2020,PrimeWorks,Software,1,1,FALSE,2026-01-07 11:09:35
+24,2020,GreenPartners,Consulting,18,18,TRUE,2026-01-07 11:09:35
+25,2021,NextSolutions,Manufacturing,15,10,TRUE,2026-01-07 11:09:35
+26,2021,AeroSystems,Manufacturing,17,11,TRUE,2026-01-07 11:09:35
+27,2021,DataSolutions,Manufacturing,18,12,TRUE,2026-01-07 11:09:35
+28,2021,PrimeGlobal,Software,11,5,FALSE,2026-01-07 11:09:35
+29,2021,OptiLabs,Analytics,25,22,TRUE,2026-01-07 11:09:35
+30,2021,TechGlobal,Manufacturing,24,18,TRUE,2026-01-07 11:09:35
+31,2021,TechNetworks,Research,15,7,TRUE,2026-01-07 11:09:35
+32,2021,GreenEnterprises,Research,16,8,TRUE,2026-01-07 11:09:35
+33,2021,InfoLabs,Research,17,15,TRUE,2026-01-07 11:09:35
+34,2021,DataEnterprises,Finance,11,8,FALSE,2026-01-07 11:09:35
+35,2021,UltraSystems,Software,22,22,TRUE,2026-01-07 11:09:35
+36,2021,NextEnterprises,Core Engineering,8,4,FALSE,2026-01-07 11:09:35
+37,2022,DataPartners,Software,23,15,TRUE,2026-01-07 11:09:35
+38,2022,AeroSystems,Analytics,13,7,FALSE,2026-01-07 11:09:35
+39,2022,NextSolutions,Core Engineering,19,10,TRUE,2026-01-07 11:09:35
+40,2022,OptiDynamics,Manufacturing,23,22,TRUE,2026-01-07 11:09:35
+41,2022,AeroVentures,Consulting,11,5,FALSE,2026-01-07 11:09:35
+42,2022,PrimeNetworks,Finance,6,5,FALSE,2026-01-07 11:09:35
+43,2022,GreenNetworks,Consulting,3,2,FALSE,2026-01-07 11:09:35
+44,2022,PrimeLabs,Energy,6,5,FALSE,2026-01-07 11:09:35
+45,2022,OptiSystems,Analytics,23,20,TRUE,2026-01-07 11:09:35
+46,2022,NovaSolutions,Energy,23,15,TRUE,2026-01-07 11:09:35
+47,2022,GreenDynamics,Software,16,9,TRUE,2026-01-07 11:09:35
+48,2022,OptiVentures,Manufacturing,17,8,TRUE,2026-01-07 11:09:35
+49,2023,OptiLabs,Consulting,25,16,TRUE,2026-01-07 11:09:35
+50,2023,DataDynamics,Research,11,7,FALSE,2026-01-07 11:09:35
+51,2023,GreenSolutions,Consulting,11,8,FALSE,2026-01-07 11:09:35
+52,2023,NextNetworks,Manufacturing,12,6,FALSE,2026-01-07 11:09:35
+53,2023,UltraDynamics,Energy,10,6,FALSE,2026-01-07 11:09:35
+54,2023,DataSolutions,Analytics,19,9,TRUE,2026-01-07 11:09:35
+55,2023,OptiVentures,Energy,5,3,FALSE,2026-01-07 11:09:35
+56,2023,NovaEnterprises,Analytics,14,8,FALSE,2026-01-07 11:09:35
+57,2023,NextLabs,Manufacturing,7,5,FALSE,2026-01-07 11:09:35
+58,2023,NovaLabs,Core Engineering,14,14,FALSE,2026-01-07 11:09:35
+59,2023,DataLabs,Analytics,11,6,FALSE,2026-01-07 11:09:35
+60,2023,OptiGlobal,Manufacturing,9,9,FALSE,2026-01-07 11:09:35

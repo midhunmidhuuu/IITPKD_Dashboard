@@ -1,0 +1,31 @@
+program_code,program_name,program_type,department,launch_year,oelp_students
+PROG201900,Interdisciplinary Programme in Data Science,Interdisciplinary,Interdisciplinary Studies,2019,0
+PROG201901,UG Programme in Cybersecurity,UG,Mechanical Engineering,2019,6
+PROG201902,Certificate Programme in Quantum Computing,Certificate,Chemical Engineering,2019,4
+PROG201903,Certificate Programme in Quantum Computing,Certificate,Chemistry,2019,1
+PROG201904,Interdisciplinary Programme in Clean Energy,Interdisciplinary,Civil Engineering,2019,9
+PROG201905,UG Programme in AI Ethics,UG,Computer Science and Engineering,2019,19
+PROG202000,Certificate Programme in Clean Energy,Certificate,Interdisciplinary Studies,2020,1
+PROG202001,Interdisciplinary Programme in Quantum Computing,Interdisciplinary,Civil Engineering,2020,0
+PROG202002,Interdisciplinary Programme in Sustainable Design,Interdisciplinary,Chemistry,2020,9
+PROG202003,UG Programme in Quantum Computing,UG,Computer Science and Engineering,2020,3
+PROG202004,Certificate Programme in Cybersecurity,Certificate,Physics,2020,15
+PROG202005,Certificate Programme in Sustainable Design,Certificate,Computer Science and Engineering,2020,10
+PROG202100,PG Programme in Cybersecurity,PG,Mechanical Engineering,2021,31
+PROG202101,Certificate Programme in Smart Manufacturing,Certificate,Chemistry,2021,6
+PROG202102,Certificate Programme in Sustainable Design,Certificate,Computer Science and Engineering,2021,7
+PROG202103,PG Programme in Cybersecurity,PG,Chemical Engineering,2021,9
+PROG202104,Certificate Programme in Sustainable Design,Certificate,Physics,2021,4
+PROG202105,PG Programme in Data Science,PG,Physics,2021,11
+PROG202200,PG Programme in Robotics,PG,Humanities and Social Sciences,2022,5
+PROG202201,Certificate Programme in Cybersecurity,Certificate,Humanities and Social Sciences,2022,7
+PROG202202,PG Programme in Quantum Computing,PG,Electrical Engineering,2022,39
+PROG202203,Certificate Programme in Clean Energy,Certificate,Physics,2022,1
+PROG202204,Interdisciplinary Programme in Sustainable Design,Interdisciplinary,Civil Engineering,2022,1
+PROG202205,Interdisciplinary Programme in Sustainable Design,Interdisciplinary,Computer Science and Engineering,2022,14
+PROG202300,UG Programme in Cybersecurity,UG,Computer Science and Engineering,2023,11
+PROG202301,Interdisciplinary Programme in Clean Energy,Interdisciplinary,Mechanical Engineering,2023,0
+PROG202302,UG Programme in Quantum Computing,UG,Electrical Engineering,2023,14
+PROG202303,Interdisciplinary Programme in Data Science,Interdisciplinary,Chemistry,2023,0
+PROG202304,PG Programme in Robotics,PG,Chemical Engineering,2023,20
+PROG202305,Interdisciplinary Programme in Smart Manufacturing,Interdisciplinary,Civil Engineering,2023,8

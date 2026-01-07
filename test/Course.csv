@@ -1,0 +1,51 @@
+coursecode,coursename,offeredbydept,offeredtoprogram,credit,coordinator,cocoordinator,currentstatus
+CH500,Advanced Laboratory 1,CH,BTech,4.0,Divya Iyer,Rahul Chakraborty,Inactive
+PH501,Advanced Laboratory 2,PH,MSc,3.0,Asha Kulkarni,,Active
+MA502,Advanced Analytics 3,MA,BTech,2.0,Divya Das,,Inactive
+EE503,Advanced Design 4,EE,MTech,2.0,Shreya Iyer,Naveen Joshi,Inactive
+CE504,Advanced Systems 5,CE,MSc,4.0,Harish Pillai,Kiran Das,Active
+CSE505,Advanced Topics 6,CSE,MTech,3.0,Vikram Singh,Arjun Das,Active
+PH506,Advanced Laboratory 7,PH,MSc,2.0,Kiran Krishnan,,Inactive
+AE507,Advanced Laboratory 8,AE,BTech,3.0,Asha Gupta,,Inactive
+ME508,Advanced Laboratory 9,ME,PhD,2.0,Nisha Kulkarni,Rahul Reddy,Active
+HS509,Advanced Systems 10,HS,PhD,3.0,Rohit Menon,Deepa Mishra,Active
+EE510,Advanced Design 11,EE,MTech,2.0,Pooja Gopal,Isha Menon,Inactive
+MA511,Advanced Analytics 12,MA,MS,3.0,Kiran Gopal,Sneha Das,Active
+AE512,Advanced Design 13,AE,MTech,2.0,Pooja Verma,Manoj Singh,Inactive
+CSE513,Advanced Design 14,CSE,BTech,3.0,Manoj Iyer,Kiran Krishnan,Inactive
+PH514,Advanced Topics 15,PH,MS,4.0,Nisha Kulkarni,,Inactive
+HS515,Advanced Theory 16,HS,MTech,2.0,Divya Menon,Manoj Patel,Active
+PH516,Advanced Theory 17,PH,MS,4.0,Harish Das,,Active
+AE517,Advanced Systems 18,AE,BTech,4.0,Arjun Yadav,Shreya Patel,Active
+AE518,Advanced Systems 19,AE,MTech,3.0,Naveen Patel,Pooja Singh,Inactive
+PH519,Advanced Design 20,PH,MSc,4.0,Sameer Reddy,,Active
+CSE520,Advanced Theory 21,CSE,MSc,2.0,Rohit Gupta,Sameer Gupta,Active
+CY521,Advanced Analytics 22,CY,PhD,2.0,Isha Joshi,Nisha Kulkarni,Inactive
+MA522,Advanced Topics 23,MA,MS,4.0,Arjun Patel,,Inactive
+ME523,Advanced Laboratory 24,ME,MSc,4.0,Deepa Mehta,Vikram Mishra,Active
+CY524,Advanced Topics 25,CY,MTech,2.0,Naveen Das,Sneha Krishnan,Active
+HS525,Advanced Theory 26,HS,MTech,2.0,Harish Reddy,,Active
+AE526,Advanced Systems 27,AE,BTech,4.0,Lakshmi Mehta,Pooja Gupta,Active
+CY527,Advanced Laboratory 28,CY,MS,2.0,Isha Reddy,Sneha Yadav,Active
+CSE528,Advanced Laboratory 29,CSE,BTech,3.0,Rahul Menon,,Inactive
+CH529,Advanced Laboratory 30,CH,MTech,4.0,Sneha Raman,,Inactive
+EE530,Advanced Design 31,EE,PhD,2.0,Deepa Mishra,Deepa Patel,Active
+CE531,Advanced Analytics 32,CE,BTech,4.0,Deepa Iyer,,Inactive
+CE532,Advanced Theory 33,CE,MSc,4.0,Sameer Singh,,Inactive
+CY533,Advanced Topics 34,CY,PhD,3.0,Kiran Yadav,Deepa Das,Inactive
+PH534,Advanced Laboratory 35,PH,MTech,4.0,Sameer Krishnan,,Active
+HS535,Advanced Theory 36,HS,PhD,3.0,Isha Singh,,Inactive
+MA536,Advanced Laboratory 37,MA,MTech,4.0,Arjun Yadav,,Inactive
+MA537,Advanced Theory 38,MA,MTech,4.0,Isha Gopal,Pooja Mehta,Active
+CH538,Advanced Analytics 39,CH,BTech,3.0,Isha Mishra,Rahul Krishnan,Active
+PH539,Advanced Topics 40,PH,MS,2.0,Rohit Mishra,,Active
+ME540,Advanced Analytics 41,ME,BTech,3.0,Rohit Das,Pooja Raman,Active
+MA541,Advanced Design 42,MA,MTech,4.0,Vikram Das,Kiran Reddy,Active
+PH542,Advanced Systems 43,PH,BTech,3.0,Rohit Verma,Rohit Verma,Inactive
+PH543,Advanced Analytics 44,PH,BTech,2.0,Pooja Gupta,Deepa Nair,Active
+CH544,Advanced Theory 45,CH,MS,4.0,Sameer Patel,Rahul Das,Active
+ME545,Advanced Analytics 46,ME,MS,4.0,Asha Patel,,Inactive
+CSE546,Advanced Systems 47,CSE,MS,2.0,Nisha Iyer,,Inactive
+MA547,Advanced Analytics 48,MA,BTech,4.0,Pranav Iyer,,Active
+CH548,Advanced Systems 49,CH,MS,3.0,Naveen Joshi,,Inactive
+ME549,Advanced Theory 50,ME,MTech,4.0,Divya Menon,,Inactive

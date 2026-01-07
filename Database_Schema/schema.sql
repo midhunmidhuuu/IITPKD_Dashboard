@@ -1,47 +1,31 @@
 -- STUDENT
 
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE program_type AS ENUM ('BTech', 'MTech', 'MSc', 'MS', 'PhD');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE batch_type AS ENUM ('Jan', 'Jul');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE category_type AS ENUM ('Gen', 'EWS', 'OBC', 'SC', 'ST');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE gender_type AS ENUM ('Male', 'Female', 'Transgender');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE status_type AS ENUM ('Graduated', 'Ongoing', 'Slowpace');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
@@ -64,11 +48,7 @@ CREATE TABLE IF NOT EXISTS student (
 -- course table
 
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE course_status AS ENUM ('Active', 'Inactive');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
@@ -84,9 +64,6 @@ CREATE TABLE IF NOT EXISTS course (
     currentstatus course_status DEFAULT 'Active'
 );
 
-
-
-
 CREATE TABLE IF NOT EXISTS department (
     deptcode VARCHAR(20) PRIMARY KEY,
     deptname VARCHAR(100) NOT NULL,
@@ -95,13 +72,8 @@ CREATE TABLE IF NOT EXISTS department (
     courselist TEXT
 );
 
-
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE academic_program_type AS ENUM ('UG', 'PG', 'Certificate', 'Interdisciplinary');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
@@ -115,7 +87,6 @@ CREATE TABLE IF NOT EXISTS industry_courses (
     is_active BOOLEAN DEFAULT TRUE
 );
 
-
 CREATE TABLE IF NOT EXISTS academic_program_launch (
     program_code VARCHAR(50) PRIMARY KEY,
     program_name VARCHAR(150) NOT NULL,
@@ -126,44 +97,29 @@ CREATE TABLE IF NOT EXISTS academic_program_launch (
     CHECK (oelp_students >= 0)
 );
 
-
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE research_project_type AS ENUM ('Funded', 'Consultancy');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE project_status_type AS ENUM ('Ongoing', 'Completed');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE patent_status_type AS ENUM ('Filed', 'Granted', 'Published');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE publication_category AS ENUM ('Journal', 'Conference', 'Book Chapter', 'Monograph');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
-
 
 CREATE TABLE IF NOT EXISTS research_projects (
     project_id SERIAL PRIMARY KEY,
@@ -181,7 +137,6 @@ CREATE TABLE IF NOT EXISTS research_projects (
     CHECK (amount_sanctioned >= 0)
 );
 
-
 CREATE TABLE IF NOT EXISTS research_mous (
     mou_id SERIAL PRIMARY KEY,
     partner_name VARCHAR(200) NOT NULL,
@@ -190,7 +145,6 @@ CREATE TABLE IF NOT EXISTS research_mous (
     validity_end DATE,
     remarks TEXT
 );
-
 
 CREATE TABLE IF NOT EXISTS research_patents (
     patent_id SERIAL PRIMARY KEY,
@@ -201,7 +155,6 @@ CREATE TABLE IF NOT EXISTS research_patents (
     grant_date DATE,
     remarks TEXT
 );
-
 
 CREATE TABLE IF NOT EXISTS research_publications (
     publication_id SERIAL PRIMARY KEY,
@@ -214,13 +167,8 @@ CREATE TABLE IF NOT EXISTS research_publications (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE alumni_outcome_type AS ENUM ('HigherStudies', 'Corporate', 'Entrepreneurship', 'Other');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
@@ -244,11 +192,6 @@ CREATE TABLE IF NOT EXISTS alumni (
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-
--- Employee and related tables
-
-
-
 CREATE TABLE IF NOT EXISTS designation (
     designationid SERIAL PRIMARY KEY,
     designationname VARCHAR(50) UNIQUE NOT NULL,
@@ -259,13 +202,8 @@ CREATE TABLE IF NOT EXISTS designation (
     modifieddate TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE emp_gender AS ENUM ('Male', 'Female', 'Other', 'Transgender');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
@@ -288,31 +226,20 @@ CREATE TABLE IF NOT EXISTS employee (
     modifieddate TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE nature_type AS ENUM ('Regular', 'Contract', 'Temporary', 'Visiting', 'Adhoc');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE lien_type AS ENUM ('Yes', 'No', 'NA');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE emp_status AS ENUM ('Active', 'Relieved', 'Transferred');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
@@ -338,13 +265,8 @@ CREATE TABLE IF NOT EXISTS employment_history (
     CHECK (lienenddate IS NULL OR lienenddate >= lienstartdate)
 );
 
-
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE role_status AS ENUM ('Active', 'Relieved');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
@@ -363,7 +285,6 @@ CREATE TABLE IF NOT EXISTS additional_roles (
     modifieddate TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-
 CREATE TABLE IF NOT EXISTS externship_info (
     externid SERIAL PRIMARY KEY,
     employeeid INT REFERENCES employee(employeeid) ON DELETE CASCADE,
@@ -379,14 +300,8 @@ CREATE TABLE IF NOT EXISTS externship_info (
     modifieddate TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-
-
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE faculty_engagement_type AS ENUM ('Adjunct', 'Honorary', 'Visiting', 'FacultyFellow', 'PoP');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
@@ -404,7 +319,6 @@ CREATE TABLE IF NOT EXISTS faculty_engagement (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
-
 CREATE TABLE IF NOT EXISTS igrs_yearwise (
     grievance_year INT PRIMARY KEY,
     total_grievances_filed INT NOT NULL,
@@ -416,7 +330,6 @@ CREATE TABLE IF NOT EXISTS igrs_yearwise (
     CONSTRAINT igrs_total_equals_sum CHECK (total_grievances_filed = grievances_resolved + grievances_pending)
 );
 
-
 CREATE TABLE IF NOT EXISTS icc_yearwise (
     complaints_year INT PRIMARY KEY,
     total_complaints INT NOT NULL,
@@ -427,7 +340,6 @@ CREATE TABLE IF NOT EXISTS icc_yearwise (
     CONSTRAINT icc_pending_non_negative CHECK (complaints_pending >= 0),
     CONSTRAINT icc_total_equals_sum CHECK (total_complaints = complaints_resolved + complaints_pending)
 );
-
 
 CREATE TABLE IF NOT EXISTS ewd_yearwise (
     ewd_year INT PRIMARY KEY,
@@ -445,7 +357,6 @@ CREATE TABLE IF NOT EXISTS ewd_yearwise (
     )
 );
 
-
 CREATE TABLE IF NOT EXISTS placement_summary (
     placement_year INT NOT NULL,
     program program_type NOT NULL,
@@ -458,7 +369,6 @@ CREATE TABLE IF NOT EXISTS placement_summary (
     CHECK (placed <= registered)
 );
 
-
 CREATE TABLE IF NOT EXISTS placement_companies (
     company_id SERIAL PRIMARY KEY,
     placement_year INT NOT NULL,
@@ -470,7 +380,6 @@ CREATE TABLE IF NOT EXISTS placement_companies (
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT placement_company_non_negative CHECK (offers >= 0 AND hires >= 0)
 );
-
 
 CREATE TABLE IF NOT EXISTS placement_packages (
     placement_year INT NOT NULL,
@@ -496,93 +405,15 @@ CREATE TABLE IF NOT EXISTS placement_packages (
         )
     )
 );
- 
- 
+
 DO $$ BEGIN
-    DO $$ BEGIN
-    CREATE TYPE research_project_type AS ENUM ('Funded', 'Consultancy');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
-DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE research_project_status AS ENUM ('Ongoing', 'Completed');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
+
 DO $$ BEGIN
-    DO $$ BEGIN
     CREATE TYPE research_patent_status AS ENUM ('Filed', 'Granted', 'Published');
 EXCEPTION
     WHEN duplicate_object THEN null;
 END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
-DO $$ BEGIN
-    DO $$ BEGIN
-    CREATE TYPE publication_category AS ENUM ('Journal', 'Conference', 'Book Chapter', 'Monograph');
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
-EXCEPTION
-    WHEN duplicate_object THEN null;
-END $$;
-
-
-CREATE TABLE IF NOT EXISTS research_projects (
-    project_id SERIAL PRIMARY KEY,
-    project_title VARCHAR(255) NOT NULL,
-    principal_investigator VARCHAR(150) NOT NULL,
-    department VARCHAR(150),
-    project_type research_project_type NOT NULL,
-    funding_agency VARCHAR(200),
-    client_organization VARCHAR(200),
-    amount_sanctioned DECIMAL(14, 2),
-    start_date DATE NOT NULL,
-    end_date DATE,
-    status research_project_status NOT NULL,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
-    CHECK (amount_sanctioned IS NULL OR amount_sanctioned >= 0)
-);
-
-
-CREATE TABLE IF NOT EXISTS research_mous (
-    mou_id SERIAL PRIMARY KEY,
-    partner_name VARCHAR(200) NOT NULL,
-    collaboration_nature VARCHAR(200),
-    date_signed DATE NOT NULL,
-    validity_end DATE,
-    remarks TEXT
-);
-
-
-CREATE TABLE IF NOT EXISTS research_patents (
-    patent_id SERIAL PRIMARY KEY,
-    patent_title VARCHAR(255) NOT NULL,
-    inventors TEXT NOT NULL,
-    patent_status research_patent_status NOT NULL,
-    filing_date DATE NOT NULL,
-    grant_date DATE,
-    remarks TEXT
-);
-
-
-CREATE TABLE IF NOT EXISTS research_publications (
-    publication_id SERIAL PRIMARY KEY,
-    publication_title VARCHAR(255) NOT NULL,
-    journal_name VARCHAR(200) NOT NULL,
-    department VARCHAR(150),
-    faculty_name VARCHAR(150),
-    publication_year INT NOT NULL,
-    publication_type publication_category NOT NULL,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-);
-
---This is new changes In may need to changes in future

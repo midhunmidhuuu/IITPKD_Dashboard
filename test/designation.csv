@@ -1,0 +1,11 @@
+designationid,designationname,designationcadre,designationcategory,isactive,createddate,modifieddate
+1,Visiting Faculty 1,NA,Non-Teaching,FALSE,2026-01-07 11:09:35,2026-01-07 11:09:35
+2,Professor 2,NA,Visiting,FALSE,2026-01-07 11:09:35,2026-01-07 11:09:35
+3,Professor 3,Visiting,Teaching,TRUE,2026-01-07 11:09:35,2026-01-07 11:09:35
+4,Administrative Officer 4,Visiting,Non-Teaching,FALSE,2026-01-07 11:09:35,2026-01-07 11:09:35
+5,Associate Professor 5,Visiting,Visiting,FALSE,2026-01-07 11:09:35,2026-01-07 11:09:35
+6,Project Officer 6,Visiting,Visiting,TRUE,2026-01-07 11:09:35,2026-01-07 11:09:35
+7,Assistant Professor 7,Teaching,Visiting,TRUE,2026-01-07 11:09:35,2026-01-07 11:09:35
+8,Project Officer 8,Visiting,Visiting,FALSE,2026-01-07 11:09:35,2026-01-07 11:09:35
+9,Project Officer 9,Teaching,Teaching,TRUE,2026-01-07 11:09:35,2026-01-07 11:09:35
+10,Associate Professor 10,NA,Non-Teaching,FALSE,2026-01-07 11:09:35,2026-01-07 11:09:35

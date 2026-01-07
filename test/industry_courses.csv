@@ -1,0 +1,51 @@
+course_id,course_title,department,industry_partner,year_offered,is_active
+1,Industry Project on Energy 1,Computer Science and Engineering,Infosys,2019,TRUE
+2,Industry Project on Robotics 2,Chemistry,IBM,2019,FALSE
+3,Industry Project on Automation 3,Mathematics,Caterpillar,2019,FALSE
+4,Industry Project on Analytics 4,Mechanical Engineering,Bosch,2019,TRUE
+5,Industry Project on Energy 5,Mechanical Engineering,Schneider Electric,2019,FALSE
+6,Industry Project on Robotics 6,Humanities and Social Sciences,Bosch,2019,FALSE
+7,Industry Project on Analytics 7,Computer Science and Engineering,Hitachi,2019,TRUE
+8,Industry Project on Materials 8,Chemistry,L&T,2019,FALSE
+9,Industry Project on Automation 9,Physics,Schneider Electric,2019,TRUE
+10,Industry Project on AI 10,Civil Engineering,GE Healthcare,2019,FALSE
+11,Industry Project on Robotics 11,Computer Science and Engineering,TCS,2020,FALSE
+12,Industry Project on AI 12,Chemistry,Siemens,2020,FALSE
+13,Industry Project on AI 13,Electrical Engineering,Infosys,2020,TRUE
+14,Industry Project on Energy 14,Humanities and Social Sciences,Hitachi,2020,TRUE
+15,Industry Project on Robotics 15,Civil Engineering,Wipro,2020,TRUE
+16,Industry Project on Energy 16,Chemical Engineering,L&T,2020,TRUE
+17,Industry Project on Materials 17,Computer Science and Engineering,GE Healthcare,2020,FALSE
+18,Industry Project on Automation 18,Electrical Engineering,Reliance Industries,2020,TRUE
+19,Industry Project on AI 19,Mathematics,Caterpillar,2020,FALSE
+20,Industry Project on Analytics 20,Electrical Engineering,Hitachi,2020,TRUE
+21,Industry Project on Robotics 21,Humanities and Social Sciences,IBM,2021,TRUE
+22,Industry Project on Automation 22,Computer Science and Engineering,Shell,2021,TRUE
+23,Industry Project on Analytics 23,Electrical Engineering,Reliance Industries,2021,TRUE
+24,Industry Project on Energy 24,Civil Engineering,Honeywell,2021,TRUE
+25,Industry Project on Energy 25,Chemical Engineering,Honeywell,2021,TRUE
+26,Industry Project on AI 26,Humanities and Social Sciences,GE Healthcare,2021,TRUE
+27,Industry Project on Materials 27,Humanities and Social Sciences,GE Healthcare,2021,TRUE
+28,Industry Project on Energy 28,Mathematics,L&T,2021,FALSE
+29,Industry Project on Energy 29,Electrical Engineering,Hitachi,2021,TRUE
+30,Industry Project on Energy 30,Chemical Engineering,Hitachi,2021,TRUE
+31,Industry Project on AI 31,Civil Engineering,Honeywell,2022,TRUE
+32,Industry Project on Materials 32,Chemical Engineering,Shell,2022,FALSE
+33,Industry Project on Energy 33,Electrical Engineering,Wipro,2022,TRUE
+34,Industry Project on Materials 34,Mechanical Engineering,Honeywell,2022,FALSE
+35,Industry Project on Materials 35,Mathematics,Wipro,2022,TRUE
+36,Industry Project on Robotics 36,Mechanical Engineering,Siemens,2022,TRUE
+37,Industry Project on Analytics 37,Physics,IBM,2022,TRUE
+38,Industry Project on AI 38,Humanities and Social Sciences,Schneider Electric,2022,TRUE
+39,Industry Project on AI 39,Electrical Engineering,Schneider Electric,2022,TRUE
+40,Industry Project on Robotics 40,Physics,Hitachi,2022,FALSE
+41,Industry Project on Energy 41,Mechanical Engineering,ABB,2023,TRUE
+42,Industry Project on Automation 42,Chemical Engineering,Schneider Electric,2023,FALSE
+43,Industry Project on Materials 43,Civil Engineering,Caterpillar,2023,FALSE
+44,Industry Project on Robotics 44,Humanities and Social Sciences,TCS,2023,FALSE
+45,Industry Project on Energy 45,Mathematics,IBM,2023,FALSE
+46,Industry Project on Materials 46,Chemical Engineering,GE Healthcare,2023,TRUE
+47,Industry Project on Automation 47,Chemistry,Infosys,2023,TRUE
+48,Industry Project on Robotics 48,Civil Engineering,Schneider Electric,2023,TRUE
+49,Industry Project on Automation 49,Physics,Wipro,2023,TRUE
+50,Industry Project on Energy 50,Physics,Wipro,2023,TRUE
